@@ -42,4 +42,4 @@ dependencies {
 ...
 ```
 
-For starting using script check [Wiki page](./Example-Usage).
+For starting using script check [Wiki page](Example-Usage).
