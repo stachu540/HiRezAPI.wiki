@@ -16,11 +16,14 @@ api.userEndpoint().getPlayerAchievments(<your-player-id>);
 ## Server Status
 * Getting Last known server status (data fetching from status page)
 ```java
-api.userEndpoint().getPlayerAchievments(<your-player-id>);
+Feeds feedsAll = api.gameEndpoint().serverStatus().getFeeds(true); // for all platforms in specific game
+Feeds feeds = api.gameEndpoint().serverStatus().getFeeds(); // for specific platform and specific game
+
+feeds.getLastIncident(); // <--
 ```
 * Getting Current server status
 ```java
-api.userEndpoint().getPlayerAchievments(<your-player-id>);
+api.gameEndpoint().serverStatus().getStatus()
 ```
 
 ## Items, Loadouts, Decks
