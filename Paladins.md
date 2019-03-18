@@ -29,7 +29,6 @@
 ``` soon ```
 
 # Items
-# Items
 * [getChampions](#getChampions)
 * [getChampionCard](#getChampionCard)
 * [getGodLeaderboard](#getGodLeaderboard)
