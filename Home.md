@@ -1,5 +1,12 @@
 # Getting Started
+- [Import Dependency](#Import-Dependency)
+- [Usage](#Usage)
+- [Custom Session Storage](#Custom-Session-Storage)
+
 ## Import Dependency
+- [Maven](#Maven)
+- [Gradle](#Gradle)
+- [Gradle (Kotlin DSL)](#Gradle-Kotlin-DSL)
 ### Maven
 ```xml
 <repositories>
@@ -39,6 +46,24 @@ dependencies {
 //  compile "com.github.stachu540:HiRezAPI-smite:v3"
 // for realm royale
 //  compile "com.github.stachu540:HiRezAPI-realm:v3"
+}
+```
+
+### Gradle (Kotlin DSL)
+```kts
+repositories {
+  maven("https://jitpack.io")
+}
+
+dependencies {
+// for all games
+  compile("com.github.stachu540:HiRezAPI-all:v3")
+// for paladins
+//  compile("com.github.stachu540:HiRezAPI-paladins:v3")
+// for smite
+//  compile("com.github.stachu540:HiRezAPI-smite:v3")
+// for realm royale
+//  compile("com.github.stachu540:HiRezAPI-realm:v3")
 }
 ```
 ## Usage
