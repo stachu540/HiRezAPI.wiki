@@ -1,48 +1,17 @@
 # Endpoints
-
 * [Connection](#Connection)
-  * [ping](#ping)
-  * [createSession](#createSession)
-  * [testSession](#testSession)
-  * [getDataUsed](#getDataUsed)
-  * [getHiRezServerStatus](#getHiRezServerStatus)
-  * [getPatchInfo](#getPatchInfo)
 * [Items](#Items)
-  * [getGods](#getGods)
-  * [getGodLeaderboard](#getGodLeaderboard)
-  * [getGodSkins](#getGodSkins)
-  * [getGodRecommendedItems](#getGodRecommendedItems)
-  * [getItems](#getItems)
 * [Player](#Player)
-  * [getPlayer](#getPlayer)
-  * [getPlayer [portalId]](#getPlayer-portalId)
-  * [getPlayerIdByName](#getPlayerIdByName)
-  * [getplayerIdByPortalUserId](#getplayerIdByPortalUserId)
-  * [getplayerIdsByGamertag](#getplayerIdsByGamertag)
-  * [getFriends](#getFriends)
-  * [getGodRanks](#getGodRanks)
-  * [getPlayerAchievements](#getPlayerAchievements)
-  * [getPlayerStatus](#getPlayerStatus)
 * [Match](#Match)
-  * [getMatchHistory](#getMatchHistory)
-  * [getQueueStats](#getQueueStats)
-  * [getDemoDetails](#getDemoDetails)
-  * [getMatchDetails](#getMatchDetails)
-  * [getMatchDetailsBatch](#getMatchDetailsBatch)
-  * [getMatchIdsByQueue](#getMatchIdsByQueue)
-  * [getMatchPlayerDetails](#getMatchPlayerDetails)
-  * [getTopMatches](#getTopMatches)
-  * [getLeagueLeaderboard](#getLeagueLeaderboard)
-  * [getLeagueSeasons](#getLeagueSeasons)
 * [Teams](#Teams)
-  * [getTeamDetails](#getTeamDetails)
-  * [getTeamPlayers](#getTeamPlayers)
-  * [searchTeams](#searchTeams)
 * [Other](#Other)
-  * [getEsportsProLeagueDetails](#getEsportsProLeagueDetails)
-  * [getMOTD](#getMOTD)
-
 # Connection
+* [ping](#ping)
+* [createSession](#createSession)
+* [testSession](#testSession)
+* [getDataUsed](#getDataUsed)
+* [getHiRezServerStatus](#getHiRezServerStatus)
+* [getPatchInfo](#getPatchInfo)
 ## ping
 ``` soon ```
 ## createSession
@@ -56,6 +25,11 @@
 ## getPatchInfo
 ``` soon ```
 # Items
+* [getGods](#getGods)
+* [getGodLeaderboard](#getGodLeaderboard)
+* [getGodSkins](#getGodSkins)
+* [getGodRecommendedItems](#getGodRecommendedItems)
+* [getItems](#getItems)
 ## getGods
 ``` soon ```
 ## getGodLeaderboard
@@ -67,6 +41,15 @@
 ## getItems
 ``` soon ```
 # Player
+* [getPlayer](#getPlayer)
+* [getPlayer [portalId]](#getPlayer-portalId)
+* [getPlayerIdByName](#getPlayerIdByName)
+* [getplayerIdByPortalUserId](#getplayerIdByPortalUserId)
+* [getplayerIdsByGamertag](#getplayerIdsByGamertag)
+* [getFriends](#getFriends)
+* [getGodRanks](#getGodRanks)
+* [getPlayerAchievements](#getPlayerAchievements)
+* [getPlayerStatus](#getPlayerStatus)
 ## getPlayer
 ``` soon ```
 ## getPlayer [portalId]
@@ -86,6 +69,16 @@
 ## getPlayerStatus
 ``` soon ```
 # Match
+* [getMatchHistory](#getMatchHistory)
+* [getQueueStats](#getQueueStats)
+* [getDemoDetails](#getDemoDetails)
+* [getMatchDetails](#getMatchDetails)
+* [getMatchDetailsBatch](#getMatchDetailsBatch)
+* [getMatchIdsByQueue](#getMatchIdsByQueue)
+* [getMatchPlayerDetails](#getMatchPlayerDetails)
+* [getTopMatches](#getTopMatches)
+* [getLeagueLeaderboard](#getLeagueLeaderboard)
+* [getLeagueSeasons](#getLeagueSeasons)
 ## getMatchHistory
 ``` soon ```
 ## getQueueStats
@@ -107,6 +100,9 @@
 ## getLeagueSeasons
 ``` soon ```
 # Teams
+* [getTeamDetails](#getTeamDetails)
+* [getTeamPlayers](#getTeamPlayers)
+* [searchTeams](#searchTeams)
 ## getTeamDetails
 ``` soon ```
 ## getTeamPlayers
@@ -114,6 +110,8 @@
 ## searchTeams
 ``` soon ```
 # Other
+* [getEsportsProLeagueDetails](#getEsportsProLeagueDetails)
+* [getMOTD](#getMOTD)
 ## getEsportsProLeagueDetails
 ``` soon ```
 ## getMOTD
