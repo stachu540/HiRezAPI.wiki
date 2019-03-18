@@ -63,3 +63,6 @@ RealmRoyale.initConfig {
   // setDefaultLanguage(Language.Polish)
 }
 ```
+
+# Custom Session Storage
+To Create your own Session Storage use `SessionStorage` interface
