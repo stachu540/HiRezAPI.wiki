@@ -4,8 +4,8 @@
 ```xml
 <repositories>
     <repository>
-        <id>jcenter</id>
-        <url>https://jcenter.bintray.com</url>
+        <id>jitpack</id>
+        <url>https://jitpack.io</url>
     </repository>
 </repositories>
 
@@ -13,48 +13,53 @@
     <dependency>
           <groupId>com.github.stachu540</groupId>
           <!--for all games-->
-          <artifactId>HiRezAPI-core</artifactId> 
+          <artifactId>HiRezAPI-all</artifactId> 
           <!--for paladins-->
           <!--<artifactId>HiRezAPI-paladins</artifactId>-->
           <!--for smite-->
           <!--<artifactId>HiRezAPI-smite</artifactId>-->
-          <version>2.1.0</version>
+          <!--for realm royale-->
+          <!--<artifactId>HiRezAPI-realm</artifactId>-->
+          <version>v3</version>
      </dependency>
 </dependencies>
 ```
 ### Gradle
 ```groovy
 repositories {
-  jcenter()
+  maven { url "https://jitpack.io" }
 }
 
 dependencies {
-    // for all games
-  compile "com.github.stachu540:HiRezAPI-core:2.1.0"
-    // for paladins
-//  compile "com.github.stachu540:HiRezAPI-paladins:2.1.0"
-    // for smite
-//  compile "com.github.stachu540:HiRezAPI-smite:2.1.0"
+// for all games
+  compile "com.github.stachu540:HiRezAPI-all:v3"
+// for paladins
+//  compile "com.github.stachu540:HiRezAPI-paladins:v3"
+// for smite
+//  compile "com.github.stachu540:HiRezAPI-smite:v3"
+// for realm royale
+//  compile "com.github.stachu540:HiRezAPI-realm:v3"
 }
 ```
 ## Usage
-### Core `HiRezAPI-core`
-Example below shows initialize API for Smite PC
-```java
-SmiteGame smite = API.smite(Smite.PC).init("<dev-id>", "<auth-key>");
+
+### Initialize configuration
+Using `ConfigBuilder` you will initialize into the `#initConfig(<config>)`
+
+* For Smite is `SmiteGame`
+* For Paladins is `Paladins`
+* For Realm Royale is `RealmRoyale`
+
+Those classes are have static methods. You don't need initialization into field or variable.
+
+example
+```kotlin
+RealmRoyale.initConfig {
+  setDevId("1004")
+  setAuthKey("23DF3C7E9BD14D84BF892AD206B6755C")
+  // setUserAgent("User Agent")
+  // setSessionStorage(FileSessionStorage("session.txt"))
+  // setEndpoint(Realm)
+  // setDefaultLanguage(Language.Polish)
+}
 ```
-Another example below shows initialize API for Paladins XBOX
-```java
-PaladinsGame smite = API.paladins(Paladins.XBOX).init("<dev-id>", "<auth-key>");
-```
-### Smite `HiRezAPI-smite`
-Example below shows initialize API for Smite PC
-```java
-SmiteGame smite = SmiteAPI.of(Smite.PC).init("<dev-id>", "<auth-key>");
-```
-### Paladins `HiRezAPI-paladins`
-Example below shows initialize API for Paladins XBOX
-```java
-PaladinsGame smite = PaladinsAPI.of(Paladins.XBOX).init("<dev-id>", "<auth-key>");
-```
-It is up to you which Classes are you using
