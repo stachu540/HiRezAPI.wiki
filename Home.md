@@ -1,7 +1,11 @@
 # Getting Started
+- [Request API access](#Request-API-access)
 - [Import Dependency](#Import-Dependency)
 - [Usage](#Usage)
 - [Custom Session Storage](#Custom-Session-Storage)
+
+## Request API access
+To access the APIs you'll need your own set of credentials which consist of a Developer ID (devId) and an Authentication Key (authKey). To getting those credentials, you need filling form on this link: https://fs12.formsite.com/HiRez/form48/secure_index.html
 
 ## Import Dependency
 - [Maven](#Maven)
