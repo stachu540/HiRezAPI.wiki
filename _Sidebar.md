@@ -1,5 +1,5 @@
 - [Getting Started](/stachu540/HiRezAPI/wiki)
-- [Kotlin and Android](/stachu540/HiRezAPI/wiki/kotlin-&-android)
+- [Android](/stachu540/HiRezAPI/wiki/kotlin-&-android)
 - [Smite](/stachu540/HiRezAPI/wiki/smite)
 - [Paladins](/stachu540/HiRezAPI/wiki/paladins)
 - [Realm Royale](/stachu540/HiRezAPI/wiki/realm-royale)
