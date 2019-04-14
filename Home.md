@@ -15,8 +15,8 @@ To access the APIs you'll need your own set of credentials which consist of a De
 ```xml
 <repositories>
     <repository>
-        <id>jitpack</id>
-        <url>https://jitpack.io</url>
+        <id>jcenter</id>
+        <url>https://jcenter.bintray.com</url>
     </repository>
 </repositories>
 
@@ -31,43 +31,43 @@ To access the APIs you'll need your own set of credentials which consist of a De
           <!--<artifactId>HiRezAPI-smite</artifactId>-->
           <!--for realm royale-->
           <!--<artifactId>HiRezAPI-realm</artifactId>-->
-          <version>v3</version>
+          <version>${version}</version>
      </dependency>
 </dependencies>
 ```
 ### Gradle
 ```groovy
 repositories {
-  maven { url "https://jitpack.io" }
+  jcenter()
 }
 
 dependencies {
 // for all games
-  compile "com.github.stachu540:HiRezAPI-all:v3"
+  compile "com.github.stachu540:HiRezAPI-all:$version"
 // for paladins
-//  compile "com.github.stachu540:HiRezAPI-paladins:v3"
+//  compile "com.github.stachu540:HiRezAPI-paladins:$version"
 // for smite
-//  compile "com.github.stachu540:HiRezAPI-smite:v3"
+//  compile "com.github.stachu540:HiRezAPI-smite:$version"
 // for realm royale
-//  compile "com.github.stachu540:HiRezAPI-realm:v3"
+//  compile "com.github.stachu540:HiRezAPI-realm:$version"
 }
 ```
 
 ### Gradle (Kotlin DSL)
 ```kts
 repositories {
-  maven("https://jitpack.io")
+  jcenter()
 }
 
 dependencies {
 // for all games
-  compile("com.github.stachu540:HiRezAPI-all:v3")
+  compile("com.github.stachu540:HiRezAPI-all:$version")
 // for paladins
-//  compile("com.github.stachu540:HiRezAPI-paladins:v3")
+//  compile("com.github.stachu540:HiRezAPI-paladins:$version")
 // for smite
-//  compile("com.github.stachu540:HiRezAPI-smite:v3")
+//  compile("com.github.stachu540:HiRezAPI-smite:$version")
 // for realm royale
-//  compile("com.github.stachu540:HiRezAPI-realm:v3")
+//  compile("com.github.stachu540:HiRezAPI-realm:$version")
 }
 ```
 ## Usage
