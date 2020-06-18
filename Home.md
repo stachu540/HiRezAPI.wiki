@@ -72,24 +72,32 @@ dependencies {
 ```
 ## Usage
 
-### Initialize configuration
-Using `ConfigBuilder` you will initialize into the `#initConfig(<config>)`
+### Initialize instance
+Each classes below have `#create()` method to initialize instance:
 
 * For Smite is `SmiteGame`
 * For Paladins is `Paladins`
 * For Realm Royale is `RealmRoyale`
 
-Those classes are have static methods. You don't need initialization into field or variable.
-
-example
+Example:
 ```java
-RealmRoyale.initConfig(new ConfigurationBuilder()
+// JAVA
+Paladins.create(config -> config
   .setDevId("1004")
   .setAuthKey("23DF3C7E9BD14D84BF892AD206B6755C")
   // setUserAgent("User Agent") - Default is "HiRezAPI <version> [Rev. <commit_hash>]"
   // setSessionStorage(FileSessionStorage("session.txt")) - default is Cached while java process is in active
-  // setEndpoint(Realm) - Default is PC
   // setDefaultLanguage(Language.Polish) - Default is English
+)
+```
+```kotlin
+// Kotlin
+SmiteGame.create {
+  it.devId = "1004"
+  it.authKey = "23DF3C7E9BD14D84BF892AD206B6755C"
+  // it.userAgent = "User Agent" - Default is "HiRezAPI <version> [Rev. <commit_hash>]"
+  // it.setSessionStorage = FileSessionStorage("session.txt") - default is Cached while java process is in active
+  // it.defaultLanguage = Language.Polish - Default is English
 )
 ```
 
